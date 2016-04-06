@@ -19,3 +19,5 @@
 - http://itcss.io/
 - https://github.com/angular/angular-seed
 - [Rules and Resources](https://www.angularattack.com/rules)
+- http://parse.com
+- https://pusher.com
