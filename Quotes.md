@@ -1,5 +1,9 @@
-<h1 align="center">Important Quotes</h1>
+<div align="center">
+<h1>Important Quotes</h1>
+<img src="https://pbs.twimg.com/media/CcvLkujW0AQ8UHi.jpg">
+</div>
 
+----
 > The overall score will be the average of all 5 components (innovation, design, utility / fun,  and popularity).
 
 > &mdash; https://www.angularattack.com/scoring
