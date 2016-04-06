@@ -1,6 +1,6 @@
 <div align="center">
 <h1>AngularAttack Hackathon &mdash; <br> <a href="https://www.angularattack.com">https://www.angularattack.com</a> </h1>
-<img src="https://pbs.twimg.com/media/CcvLkujW0AQ8UHi.jpg">
+<img src="https://pbs.twimg.com/media/Cdgqmn1W4AEBsnG.png:small">
 </div>
 
 # Angular App Idea Resources
