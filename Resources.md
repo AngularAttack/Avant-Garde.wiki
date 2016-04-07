@@ -12,12 +12,13 @@
 - https://www.angularattack.com/blog/angular2-tutorials
 
 # Miscellaneous Learning Resources <kbd></kbd>
-- https://www.youtube.com/watch?v=FEs2jgZBaQA
+- [CSSconf EU 2014 | Addy Osmani: CSS Performance Tooling](https://www.youtube.com/watch?v=FEs2jgZBaQA)
+- [Philip Roberts: What the heck is the event loop anyway? | JSConf EU 2014](https://www.youtube.com/watch?v=8aGhZQkoFbQ)
 
 # Other Links
 - https://twitter.com/angularattack
-- http://itcss.io/
+- CSS Architecture &mdash; [ITCSS](http://itcss.io/)
 - https://github.com/angular/angular-seed
-- [Rules and Resources](https://www.angularattack.com/rules)
+- [Hackathon &mdash; Rules and Resources](https://www.angularattack.com/rules)
 - http://parse.com
 - https://pusher.com
