@@ -1,5 +1,5 @@
 <div align="center">
-<h1>Important Quotes</h1>
+<h1>Useful Quotes</h1>
 <img src="https://pbs.twimg.com/media/CcvLkujW0AQ8UHi.jpg">
 </div>
 
@@ -32,4 +32,18 @@ Source code will be hosted in a shiny, free git repository provided by GitHub. W
 
 > #### Game End
 [![](http://i.imgur.com/rgaDivS.png)](https://www.wolframalpha.com/input/?i=May+16,+2016+0:00+UTC)
+
+----
+> **Phillip:** JavaScript what are you?
+
+> **JS:** I'm a single threaded, single concurrent language  ‑‑ right. yeah, cool, :sunglasses: :confused: 
+I have a call stack, an event loop, a callback queue, and some other APIs and stuff.  ‑‑ ...rite. :confused: 
+
+> **Phillip**: V8, do you have a call stack, an event loop, a callback queue, and some other APIs and stuff? :sunglasses: 
+
+> **V8**: I have a call stack and a heap, I don't know what those other things are.
+
+> **Phillip**: ...okay :confused: 
+
+> &mdash; https://www.youtube.com/watch?v=8aGhZQkoFbQ
 
