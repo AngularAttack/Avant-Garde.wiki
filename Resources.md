@@ -12,6 +12,7 @@
 - https://www.angularattack.com/blog/angular2-tutorials
 - [Upgrade from Angular 1.x to 2.0 Tutorial :sunglasses: ](https://angular.io/docs/ts/latest/guide/upgrade.html)
 - [Upgrade from Angular 1.x to 2.0 Quick Reference](https://angular.io/docs/ts/latest/cookbook/a1-a2-quick-reference.html)
+- [Angular 2 Complete Course &mdash; Youtube](https://www.youtube.com/watch?v=d6Dp4Dyeke8&list=PL55RiY5tL51olfU2IEqr455EYLkrhmh3n)
 
 # Miscellaneous Learning Resources <kbd></kbd>
 - [CSSconf EU 2014 | Addy Osmani: CSS Performance Tooling](https://www.youtube.com/watch?v=FEs2jgZBaQA)
