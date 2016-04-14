@@ -19,6 +19,7 @@
 # Miscellaneous Learning Resources <kbd></kbd>
 - [CSSconf EU 2014 | Addy Osmani: CSS Performance Tooling](https://www.youtube.com/watch?v=FEs2jgZBaQA)
 - [Philip Roberts: What the heck is the event loop anyway? | JSConf EU 2014](https://www.youtube.com/watch?v=8aGhZQkoFbQ)
+- [Dan Abramov | Redux and Hot Reloading] (https://www.youtube.com/watch?v=xsSnOQynTHs)
 
 # Other Links
 - https://twitter.com/angularattack
